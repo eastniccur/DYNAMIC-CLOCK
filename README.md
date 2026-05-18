@@ -24,6 +24,11 @@ Instead of manually manipulating raw JavaScript , the application passes a nativ
 - `yyyy`: Four-digit calendar year
 - `hh:mm:ss a`: 12-hour clock sequence with real-time seconds and an AM/PM marker
 
+
+--- 
+### SCREENSHOT OF THE DYNAMIC CLOCK.
+
+![App Screenshot](images/screenshot.png "Main Screen") 
 ---
 
 ##  Installation & Setup
